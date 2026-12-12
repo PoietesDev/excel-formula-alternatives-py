@@ -1,0 +1,11 @@
+# Virtual environment & cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+output/
+
+.env
+.DS_Store
+Thumbs.db
